@@ -105,7 +105,7 @@ export const DynamicMenu: React.FC<DynamicMenuProps> = ({
 
   return (
     <section id="menu" className="relative overflow-hidden py-16 bg-gradient-to-b from-amber-50/40 via-white to-emerald-50/30 border-b border-stone-200 scroll-mt-20">
-      {/* Decorative Corner Christmas Pine Garland in Menu */}
+      {/* Decorative Corner Festive Garland in Menu */}
       <div className="absolute top-0 right-0 w-36 sm:w-56 h-36 sm:h-56 opacity-60 pointer-events-none select-none z-0">
         <ChristmasGarland variant="corner-right" className="w-full h-full" />
       </div>

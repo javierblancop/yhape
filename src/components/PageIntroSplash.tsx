@@ -57,10 +57,10 @@ export const PageIntroSplash: React.FC = () => {
       {/* Main Logo Card Container */}
       <div className="relative max-w-sm w-full bg-white/10 backdrop-blur-md rounded-3xl p-8 border-2 border-amber-400/60 shadow-2xl text-center space-y-6 transform transition-transform">
         
-        {/* Christmas festive badge (Enlarged) */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-red-600 via-amber-500 to-emerald-600 text-white font-black text-xs uppercase tracking-widest shadow-lg border-2 border-amber-300">
-          <span className="text-lg animate-bounce">🎄</span>
-          <span>¡FELICES FIESTAS DE NAVIDAD!</span>
+        {/* New Year festive badge (Enlarged) */}
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-600 text-white font-black text-xs uppercase tracking-widest shadow-lg border-2 border-amber-300">
+          <span className="text-lg animate-bounce">🎆</span>
+          <span>¡FELIZ NOCHEVIEJA!</span>
           <span className="text-lg">⭐</span>
         </div>
 
@@ -71,7 +71,7 @@ export const PageIntroSplash: React.FC = () => {
             alt="Logotipo Oficial YHAPE Tapas & Picoteo"
             className="w-full h-full object-contain filter drop-shadow-sm transition-transform hover:scale-105"
           />
-          <span className="absolute -top-3 -right-3 text-3xl animate-bounce">🎄</span>
+          <span className="absolute -top-3 -right-3 text-3xl animate-bounce">🎆</span>
         </div>
 
         {/* Slogan and Brand Subtitle */}
@@ -83,8 +83,8 @@ export const PageIntroSplash: React.FC = () => {
             by K. Saez
           </p>
           <div className="pt-2 flex items-center justify-center gap-2 text-sm text-amber-200 font-extrabold">
-            <span className="text-xl">🎅</span>
-            <span>Tapas Festivas &amp; Brindis Navideño Brasileño</span>
+            <span className="text-xl">🥂</span>
+            <span>Tapas Festivas &amp; Brindis de Fin de Año</span>
             <span className="text-xl">✨</span>
           </div>
           <p className="text-[11px] text-stone-400 font-medium">

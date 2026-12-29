@@ -2,11 +2,15 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { ChristmasGarland } from './ChristmasGarland';
 
+/**
+ * Motivos de Fin de Año (Nochevieja): fuegos artificiales, brindis, uvas de la suerte
+ * y confeti dorado. Misma estructura y API que la decoración navideña anterior.
+ */
 export const ChristmasDecor: React.FC = () => {
   const [decorVisible, setDecorVisible] = useState(true);
 
-  // Snowflakes with randomized positions, sizes, and delays
-  const snowflakes = [
+  // Chispas doradas que caen (antes copos de nieve)
+  const sparkles = [
     { id: 1, left: '5%', size: 'text-base sm:text-xl', delay: 0, duration: 11 },
     { id: 2, left: '15%', size: 'text-xs sm:text-sm', delay: 2, duration: 14 },
     { id: 3, left: '25%', size: 'text-lg sm:text-2xl', delay: 4, duration: 10 },
@@ -23,14 +27,14 @@ export const ChristmasDecor: React.FC = () => {
       {/* Floating Toggle Button */}
       <button
         onClick={() => setDecorVisible(!decorVisible)}
-        className="fixed bottom-20 left-3 sm:bottom-6 sm:left-6 z-40 max-sm:hidden bg-stone-950/90 hover:bg-stone-900 text-amber-300 hover:text-amber-200 border-2 border-red-500/80 p-2 sm:px-3 sm:py-2 rounded-2xl shadow-2xl backdrop-blur-md text-[11px] font-black flex items-center gap-1.5 transition-all transform hover:scale-105 cursor-pointer pointer-events-auto"
-        title="Mostrar u ocultar motivos de Navidad"
-        aria-label="Alternar motivos de Navidad"
+        className="fixed bottom-20 left-3 sm:bottom-6 sm:left-6 z-40 max-sm:hidden bg-stone-950/90 hover:bg-stone-900 text-amber-300 hover:text-amber-200 border-2 border-amber-400/80 p-2 sm:px-3 sm:py-2 rounded-2xl shadow-2xl backdrop-blur-md text-[11px] font-black flex items-center gap-1.5 transition-all transform hover:scale-105 cursor-pointer pointer-events-auto"
+        title="Mostrar u ocultar motivos de Fin de Año"
+        aria-label="Alternar motivos de Fin de Año"
       >
-        <span className="text-base sm:text-lg animate-bounce">🎄</span>
-        <span className="hidden sm:inline">Navidad YHAPE</span>
+        <span className="text-base sm:text-lg animate-bounce">🎆</span>
+        <span className="hidden sm:inline">Fin de Año YHAPE</span>
         {decorVisible ? (
-          <span className="text-[10px] bg-red-600 text-white font-black px-1.5 py-0.5 rounded-full">Activo</span>
+          <span className="text-[10px] bg-amber-500 text-stone-950 font-black px-1.5 py-0.5 rounded-full">Activo</span>
         ) : (
           <span className="text-[10px] bg-stone-700 text-stone-300 font-bold px-1.5 py-0.5 rounded-full">Oculto</span>
         )}
@@ -40,29 +44,27 @@ export const ChristmasDecor: React.FC = () => {
         <div className="pointer-events-none fixed inset-0 z-30 overflow-hidden" aria-hidden="true">
           
           {/* ======================================================== */}
-          {/* 1. CHRISTMAS PINE & BAUBLE GARLANDS IN TOP CORNERS       */}
+          {/* 1. GUIRNALDAS DORADAS DE FIN DE AÑO EN LAS ESQUINAS      */}
           {/* ======================================================== */}
           
-          {/* Top-Right Christmas Pine Branch & Baubles */}
           <div className="absolute top-0 right-0 w-16 sm:w-60 h-16 sm:h-60 opacity-90 select-none pointer-events-none transition-all">
             <ChristmasGarland
               variant="corner-right"
-              className="w-full h-full filter drop-shadow-[0_4px_12px_rgba(220,38,38,0.4)]"
+              className="w-full h-full filter drop-shadow-[0_4px_12px_rgba(245,158,11,0.45)]"
             />
           </div>
 
-          {/* Top-Left Christmas Pine Branch & Baubles */}
           <div className="absolute top-0 left-0 w-16 sm:w-60 h-16 sm:h-60 opacity-90 select-none pointer-events-none transition-all">
             <ChristmasGarland
               variant="corner-left"
-              className="w-full h-full filter drop-shadow-[0_4px_12px_rgba(34,197,94,0.4)]"
+              className="w-full h-full filter drop-shadow-[0_4px_12px_rgba(245,158,11,0.45)]"
             />
           </div>
 
           {/* ======================================================== */}
-          {/* 2. GENTLE FLOATING SNOWFLAKES (Winter Torremolinos Glow) */}
+          {/* 2. CHISPAS DORADAS QUE CAEN (Brillo de Nochevieja)        */}
           {/* ======================================================== */}
-          {snowflakes.map((flake) => (
+          {sparkles.map((flake) => (
             <motion.div
               key={flake.id}
               initial={{ y: -40, opacity: 0 }}
@@ -79,14 +81,14 @@ export const ChristmasDecor: React.FC = () => {
                 ease: 'linear',
               }}
               style={{ left: flake.left }}
-              className={`absolute top-0 ${flake.size} text-white/90 select-none filter drop-shadow-[0_0_8px_rgba(255,255,255,0.8)]`}
+              className={`absolute top-0 ${flake.size} text-amber-200/90 select-none filter drop-shadow-[0_0_8px_rgba(251,191,36,0.85)]`}
             >
-              ❄️
+              ✨
             </motion.div>
           ))}
 
           {/* ======================================================== */}
-          {/* 3. FLOATING CHRISTMAS TREE (Top Left)                    */}
+          {/* 3. FUEGOS ARTIFICIALES (Arriba a la izquierda)           */}
           {/* ======================================================== */}
           <motion.div
             initial={{ scale: 0.9, opacity: 0 }}
@@ -103,17 +105,17 @@ export const ChristmasDecor: React.FC = () => {
             className="absolute top-36 sm:top-44 left-3 sm:left-10 select-none z-30 hidden 2xl:block"
           >
             <div className="relative group">
-              <span className="text-5xl sm:text-7xl filter drop-shadow-[0_0_25px_rgba(34,197,94,0.95)] drop-shadow-[0_4px_16px_rgba(0,0,0,0.5)]">
-                🎄
+              <span className="text-5xl sm:text-7xl filter drop-shadow-[0_0_25px_rgba(251,191,36,0.95)] drop-shadow-[0_4px_16px_rgba(0,0,0,0.5)]">
+                🎆
               </span>
-              <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 text-[10px] sm:text-xs font-black bg-stone-950/85 text-amber-300 px-2 py-0.5 rounded-full border border-red-500 whitespace-nowrap shadow-lg">
-                ¡Navidad en YHAPE!
+              <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 text-[10px] sm:text-xs font-black bg-stone-950/85 text-amber-300 px-2 py-0.5 rounded-full border border-amber-400 whitespace-nowrap shadow-lg">
+                ¡Fin de Año en YHAPE!
               </span>
             </div>
           </motion.div>
 
           {/* ======================================================== */}
-          {/* 4. FLOATING SANTA & GIFT (Top Right)                     */}
+          {/* 4. BRINDIS CON CAVA (Arriba a la derecha)                */}
           {/* ======================================================== */}
           <motion.div
             initial={{ y: 20, opacity: 0 }}
@@ -131,8 +133,8 @@ export const ChristmasDecor: React.FC = () => {
             className="absolute top-44 sm:top-52 right-3 sm:right-12 select-none z-30 hidden 2xl:block"
           >
             <div className="relative">
-              <span className="text-5xl sm:text-7xl filter drop-shadow-[0_0_25px_rgba(239,68,68,0.95)] drop-shadow-[0_6px_16px_rgba(0,0,0,0.4)]">
-                🎅
+              <span className="text-5xl sm:text-7xl filter drop-shadow-[0_0_25px_rgba(251,191,36,0.95)] drop-shadow-[0_6px_16px_rgba(0,0,0,0.4)]">
+                🥂
               </span>
               <span className="absolute -top-3 -right-2 text-2xl sm:text-3xl animate-pulse">
                 ✨
@@ -141,7 +143,7 @@ export const ChristmasDecor: React.FC = () => {
           </motion.div>
 
           {/* ======================================================== */}
-          {/* 5. FLOATING GOLDEN BELLS & RED BOW (Mid-Page)            */}
+          {/* 5. UVAS DE LA SUERTE (Centro izquierda)                  */}
           {/* ======================================================== */}
           <motion.div
             initial={{ opacity: 0 }}
@@ -159,17 +161,17 @@ export const ChristmasDecor: React.FC = () => {
             className="absolute top-[52%] left-3 sm:left-14 select-none z-30 hidden 2xl:block"
           >
             <div className="relative flex items-center gap-1">
-              <span className="text-4xl sm:text-6xl filter drop-shadow-[0_0_20px_rgba(245,158,11,0.9)] drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]">
-                🔔
+              <span className="text-4xl sm:text-6xl filter drop-shadow-[0_0_20px_rgba(139,92,246,0.85)] drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]">
+                🍇
               </span>
-              <span className="text-2xl sm:text-3xl filter drop-shadow-[0_0_10px_rgba(239,68,68,0.8)]">
-                🎀
+              <span className="text-2xl sm:text-3xl filter drop-shadow-[0_0_10px_rgba(251,191,36,0.85)]">
+                ⭐
               </span>
             </div>
           </motion.div>
 
           {/* ======================================================== */}
-          {/* 6. SNOWMAN & GIFT BOX (Mid-Right)                        */}
+          {/* 6. RELOJ DE MEDIANOCHE & CONFETI (Centro derecha)        */}
           {/* ======================================================== */}
           <motion.div
             initial={{ opacity: 0 }}
@@ -187,17 +189,17 @@ export const ChristmasDecor: React.FC = () => {
             className="absolute top-[68%] right-3 sm:right-14 select-none z-30 hidden 2xl:block"
           >
             <div className="flex items-center gap-1.5">
-              <span className="text-4xl sm:text-6xl filter drop-shadow-[0_0_20px_rgba(255,255,255,0.9)]">
-                ⛄
+              <span className="text-4xl sm:text-6xl filter drop-shadow-[0_0_20px_rgba(255,255,255,0.85)]">
+                🕛
               </span>
-              <span className="text-3xl sm:text-4xl animate-bounce filter drop-shadow-[0_0_15px_rgba(239,68,68,0.85)]">
-                🎁
+              <span className="text-3xl sm:text-4xl animate-bounce filter drop-shadow-[0_0_15px_rgba(251,191,36,0.85)]">
+                🎊
               </span>
             </div>
           </motion.div>
 
           {/* ======================================================== */}
-          {/* 7. BOTTOM SHOOTING STAR & REINDEER                       */}
+          {/* 7. ESTRELLA Y COPA (Abajo)                               */}
           {/* ======================================================== */}
           <motion.div
             initial={{ opacity: 0 }}
@@ -218,8 +220,8 @@ export const ChristmasDecor: React.FC = () => {
               <span className="text-3xl sm:text-5xl filter drop-shadow-[0_0_15px_rgba(250,204,21,0.9)]">
                 ⭐
               </span>
-              <span className="text-4xl sm:text-6xl filter drop-shadow-[0_0_20px_rgba(180,83,9,0.9)]">
-                🦌
+              <span className="text-4xl sm:text-6xl filter drop-shadow-[0_0_20px_rgba(251,191,36,0.9)]">
+                🍾
               </span>
             </div>
           </motion.div>

@@ -149,7 +149,7 @@ export default function App() {
       {/* Initial Page Start Logo Splash Reveal */}
       <PageIntroSplash />
 
-      {/* Floating Ambient Christmas Thematic Accents */}
+      {/* Floating Ambient New Year Thematic Accents */}
       <ChristmasDecor />
 
       {/* Top Header */}
@@ -171,7 +171,7 @@ export default function App() {
           onOpenShare={() => setIsShareOpen(true)}
         />
 
-        {/* Especial Fiestas de Navidad & Fin de Año */}
+        {/* Especial Fiestas de Fin de Año */}
         <FadeInSection direction="up">
           <ChristmasSpecialSection
             onOpenReservation={() => setIsReservationOpen(true)}
@@ -287,7 +287,7 @@ export default function App() {
       />
 
       {/* 3-Second Welcome Notification Toast */}
-      {/* Popup automático retirado: la Navidad sigue accesible desde banner, menú y barra inferior */}
+      {/* Popup automático retirado: el Fin de Año sigue accesible desde banner, menú y barra inferior */}
 
     </div>
   );
